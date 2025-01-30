@@ -2,6 +2,9 @@
 
 ## Documentación de la aplicación
 [Documentación de la aplicación]().
-## Documento de visión de arquitectura
-[E2-G21-Arquitectura de la aplicación.pdf]()
+##  visión de arquitectura
+[1. Diagrama de Contexto]()
+[2. Diagrama de Dominio]()
+[2. Diagrama de Componentes]()
+[4. Diagrama de Despliegue]()
 
