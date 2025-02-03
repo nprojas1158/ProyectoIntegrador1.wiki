@@ -11,12 +11,12 @@
 # Contenido 
 
 ## Semana 2
-[Documentación del Alcance]()
-[Hoja de Trabajo]()
-[Estrategia de Pruebas]() 
-[Visión de Arquitectura]() 
+1. [Documentación del Alcance]()
+2. [Hoja de Trabajo]()
+3. [Estrategia de Pruebas]() 
+4. [Visión de Arquitectura]() 
 
-##Jira
+## Jira
 [Jira]() 
 
 
