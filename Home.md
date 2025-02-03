@@ -10,19 +10,13 @@
 
 # Contenido 
 
-## Documento del alcance
-[Documentación de la aplicación]().
-
-##  Hoja de trabajo
-[1. Diagrama de Contexto]().
-[2. Diagrama de Dominio]() 
-[2. Diagrama de Componentes]() 
-[4. Diagrama de Despliegue]()
-
-##Estrategia de pruebas
-
-
-##Visión de arquitectura
+## Semana 2
+[Documentación del Alcance]()
+[Hoja de Trabajo]()
+[Estrategia de Pruebas]() 
+[Visión de Arquitectura]() 
 
 ##Jira
+[Jira]() 
+
 
