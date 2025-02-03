@@ -13,7 +13,7 @@
 ## Semana 2
 1. [Documentación del Alcance]()
 2. [Hoja de Trabajo]()
-3. [Estrategia de Pruebas]() 
+3. [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/np_rojas1158_uniandes_edu_co/Eb96PRk71L5Ih9jNCXGt-NUBqchxCmY1wqFWnAsoQIV8_A?e=70EXgW) 
 4. [Visión de Arquitectura]() 
 
 ## Jira
